@@ -12,3 +12,6 @@
 .env.*
 *.pem
 *.key
+
+# 얼굴 포함 개인 캡처 (로컬 폴더 전용 — 공개 저장소 제외)
+docs/screenshots/private_*

@@ -10,6 +10,7 @@
 <br/>
 
 [![Live Service](https://img.shields.io/badge/Live_Demo-lesulin--guide.vercel.app-FB5C01?style=for-the-badge&logo=vercel&logoColor=white)](https://lesulin-guide.vercel.app)
+[![Best Project](https://img.shields.io/badge/2026_캡스톤디자인-우수_프로젝트_·_장학금_100만원-FFD700?style=for-the-badge&logo=trophy&logoColor=111111)](#수상-및-선정-성과)
 [![Next.js](https://img.shields.io/badge/Next.js-111111?style=for-the-badge&logo=nextdotjs&logoColor=white)](https://nextjs.org/)
 [![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=111111)](https://developer.mozilla.org/)
 [![PostgreSQL](https://img.shields.io/badge/PostgreSQL-336791?style=for-the-badge&logo=postgresql&logoColor=white)](https://www.postgresql.org/)
@@ -30,6 +31,17 @@
 | 수집 식당 | 연결 영상 | 고유 댓글 (연결 합계) | 점수 산출 · 배지 | 탐색 설문 검증 (`n=105`) | 혼합 분류기 성능 (`n=90`) |
 | :---: | :---: | :---: | :---: | :---: | :---: |
 | **1,505곳** | **1,541편** | **273,863개** (`279,487건`) | **795곳** · 배지 **37곳** | 탐색 경험 **55.2%** · 이용 의향 **71.4%** | **F1 92.9%** (LLM 호출 **20%**) |
+
+### 🏆 수상 및 선정 성과
+- **2026 캡스톤디자인 우수 프로젝트 (Best Project)** 선정 — 순천향대 × 르몽(lemong.) AI빅데이터 캡스톤디자인 (2026.12.02, 2개 선정 팀 중 1팀)
+- **장학금 100만 원 수상**
+- **선정 심사평**
+  - **페인포인트:** 설문 105명으로 '영상 속 식당을 다시 찾는 불편'을 확인하고 서비스를 설계
+  - **완성도:** 제품 완성도 최상위 — 지도 · 원본 영상 · 방문 반응 · 르슐랭 배지까지 한 흐름으로 배포
+  - **사업성 · 확장성:** 시장조사와 사업 구조가 탄탄하며, 지역 · 관광 서비스로 넓힐 수 있는 콘텐츠 기반 모델
+  - **캡스톤 의미:** 규칙 기반 분석 + Claude 재분류로 중간 피드백을 그대로 실행한 AI 활용
+
+![2026 캡스톤디자인 우수 프로젝트 선정](docs/screenshots/04_best_project.png)
 
 ---
 
